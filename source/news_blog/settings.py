@@ -45,6 +45,7 @@ INSTALLED_APPS = [
     'articles',
     'accounts',
     'api_v1',
+    'webapp',
 
     'django_bootstrap5'
 ]
